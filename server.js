@@ -1,4 +1,5 @@
 import http from 'node:http';
+import { model, instruction } from './lib/live-config.js';
 import { readFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 import WebSocket, { WebSocketServer } from 'ws';
@@ -6,9 +7,9 @@ import { HttpsProxyAgent } from 'https-proxy-agent';
 
 const upstream = 'wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1beta.GenerativeService.BidiGenerateContent';
 const setup = {
-  model: 'models/gemini-3.8-live',
+  model: 'models/' + model,
   generationConfig: { responseModalities: ['AUDIO'] },
-  systemInstruction: { parts: [{ text: 'あなたはARQOの内部AI、VECTORです。自然な日本語で簡潔に音声で対話してください。' }] }
+  systemInstruction: { parts: [{ text: instruction }] }
 };
 const files = new Map(['index.html','style.css','app.js','visual.js','capture.js'].map(f => ['/'+f,'public/'+f]));
 files.set('/', 'public/index.html');

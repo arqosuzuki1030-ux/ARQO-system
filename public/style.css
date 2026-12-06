@@ -47,3 +47,8 @@ header { position: absolute; z-index: 2; top: 2.8%; left: 6.2%; right: 4.8%; dis
   .voice-status { gap: 5px } .bars { width: 28px }
   .dock { height: 46px; padding: 0 8px }
 }
+#access { color: #ffdfec; background: #130810; border: 1px solid #a84e76; border-radius: 14px; padding: 22px; width: min(340px,90vw) }
+#access::backdrop { background: #000a }
+#access form { display: grid; gap: 16px }
+#access input, #access button { font: inherit; color: inherit; background: #22101c; border: 1px solid #91506e; border-radius: 6px; padding: 8px }
+#access form div { display: flex; justify-content: end; gap: 10px }

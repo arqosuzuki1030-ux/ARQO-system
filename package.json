@@ -11,6 +11,7 @@
     "build": "node scripts/build.mjs"
   },
   "dependencies": {
+    "@google/genai": "^3.7.0",
     "https-proxy-agent": "^9.1.0",
     "three": "^0.187.0",
     "ws": "^8.23.1"
