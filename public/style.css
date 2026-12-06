@@ -1,2 +1,49 @@
-*{box-sizing:border-box}body{margin:0;color:#f6f0f5;background:#020102;font-family:"Barlow",Arial,sans-serif}.stage{width:100%;height:100svh;min-height:315px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 46%,#230414 0%,#100309 35%,#030102 66%,#000 90%)}header{position:absolute;z-index:2;top:2.6%;left:6.2%;right:4.8%;display:flex;justify-content:space-between;align-items:center}.brand{font:500 clamp(16px,1.64vw,25px)/1 monospace;letter-spacing:.34em;transform:scaleX(1.22);transform-origin:left;text-shadow:0 0 5px #fff5}.brand small{display:block;font:9px/1.7 Arial;letter-spacing:.08em}.voice-status{display:flex;align-items:center;gap:16px;font:clamp(11px,1.3vw,18px) monospace;letter-spacing:.1em}.bars{width:44px;height:24px;display:inline-block;background:repeating-linear-gradient(90deg,#ff137b 0 2px,transparent 2px 4px);clip-path:polygon(0 47%,17% 39%,24% 48%,32% 24%,40% 38%,49% 0,56% 25%,63% 12%,70% 35%,80% 32%,85% 44%,100% 50%,82% 57%,76% 69%,67% 64%,56% 87%,49% 100%,40% 65%,32% 77%,24% 55%,16% 63%,0 53%)}
-.orbit{position:absolute;top:45%;left:50%;width:min(80vh,56vw);aspect-ratio:1;transform:translate(-50%,-50%)}#core,.ticks{width:100%;height:100%;position:absolute;inset:0}.ticks:before,.ticks:after{content:"";position:absolute;inset:5% 50%;width:1px;background:linear-gradient(#b8a6b055,transparent 6% 94%,#b8a6b055)}.ticks:after{transform:rotate(90deg) scaleY(1.18)}.session,.activity{position:absolute;top:43.8%;transform:translateY(-50%);font:11px/1.7 monospace;letter-spacing:.19em}.session{left:5.5%;display:flex;align-items:center;gap:20px}.activity{right:5.6%;border-left:1px solid #d8c6d1;padding-left:20px}.session strong,.activity strong{display:block;color:#ed90bc;font-weight:400}.bars.small{width:37px;height:16px;opacity:.7}#wave{position:absolute;bottom:1.4%;height:16%;width:100%}.rail{position:absolute;bottom:3%;left:2.5%;right:2.5%;height:1px;background:linear-gradient(90deg,#fc4f9c,transparent 15% 85%,#fc4f9c)}.dock{position:absolute;bottom:max(1.2%,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;align-items:center;justify-content:space-evenly;width:min(440px,88vw);height:50px;border:1px solid #a89aa5;border-radius:40px;background:linear-gradient(#110910ec,#020102fa);box-shadow:0 0 15px #000}.dock svg{width:21px;height:21px;stroke:currentColor;stroke-width:1.25;fill:none;stroke-linejoin:round;stroke-linecap:round}.dock>svg{opacity:.75}.dock button{width:42px;height:42px;display:grid;place-items:center;background:none;border:0;color:#ff5fa8;cursor:pointer}.dock button svg{filter:drop-shadow(0 0 3px #ff0073);stroke-width:1.9}.dock .home{border:1px solid #ff3888;border-radius:50%;width:35px;height:35px;box-shadow:0 0 7px #ff007e,inset 0 0 6px #d6005d}.dock button:hover,.dock button[aria-pressed=true]{color:white}.dock button:focus-visible{outline:2px solid white}#message{position:absolute;bottom:calc(3% + 52px);left:50%;transform:translateX(-50%);width:max-content;max-width:90%;padding:10px 16px;border:1px solid #74304f;border-radius:12px;background:#10080ff5;color:#ffdbeb;text-align:center;font-size:13px}@media(max-width:650px){.orbit{width:min(105vw,68vh)}.session,.activity{top:77%;font-size:9px}.brand small{font-size:7px}.voice-status{gap:6px}.bars{width:28px}.dock{height:46px}}
+* { box-sizing: border-box }
+body { margin: 0; background: #000; color: #f5eff3; font-family: Arial, sans-serif }
+.stage {
+  position: relative; width: 100%; height: 100svh; min-height: 315px; overflow: hidden;
+  background: radial-gradient(ellipse 56% 82% at 48% 43%, #190710 0%, #0d0207 42%, #030103 75%, #000 100%);
+}
+header { position: absolute; z-index: 2; top: 2.8%; left: 6.2%; right: 4.8%; display: flex; justify-content: space-between; align-items: center }
+.brand { color: #fff; filter: drop-shadow(0 0 2px #fce4f244) }
+.wordmark { display: block; width: clamp(110px,13vw,186px); height: auto }
+.brand small { display: block; font: 500 clamp(7px,.8vw,12px)/1.35 Arial,sans-serif; letter-spacing: .05em; transform: scaleX(1.18); transform-origin: left }
+.voice-status { display: flex; align-items: center; gap: 19px }
+#status { display: block; font: 500 clamp(12px,1.22vw,18px)/1 Arial,sans-serif; letter-spacing: .07em; transform: scaleX(1.22); transform-origin: right; margin-left: 14px }
+.bars { display: block; width: 44px; height: 24px; background: repeating-linear-gradient(90deg,#ff0c72 0 2px,#7c0634 2px 4px); clip-path: polygon(0 46%,15% 40%,21% 28%,30% 35%,36% 15%,42% 28%,50% 3%,56% 19%,63% 12%,69% 29%,78% 30%,85% 40%,100% 49%,86% 57%,77% 64%,70% 70%,63% 84%,57% 78%,49% 96%,42% 73%,36% 83%,30% 68%,21% 71%,15% 60%,0 53%) }
+.orbit { position: absolute; top: 45.55%; left: 49.6%; width: min(80vh,56vw); aspect-ratio: 1; transform: translate(-50%,-50%) }
+#core,.ticks { position: absolute; inset: 0; width: 100%; height: 100% }
+.ticks { left: .7%; color: #b4c9c1; opacity: .65 }
+.ticks i { position: absolute; width: 28px; height: 1px; background: linear-gradient(90deg,transparent,currentColor 50%,transparent) }
+.ticks i::after { content: ''; position: absolute; left: 50%; top: -6px; width: 1px; height: 13px; background: linear-gradient(transparent,currentColor,transparent) }
+.ticks i:nth-child(1),.ticks i:nth-child(2) { top: 49%; }
+.ticks i:nth-child(1) { left: -2% } .ticks i:nth-child(2) { right: -2% }
+.ticks i:nth-child(3),.ticks i:nth-child(4) { left: 50%; transform: translateX(-50%) rotate(90deg); opacity: .7 }
+.ticks i:nth-child(3) { top: 3.6% } .ticks i:nth-child(4) { bottom: 6% }
+.session,.activity { position: absolute; top: 43.8%; transform: translateY(-50%); font: 500 clamp(9px,.83vw,13px)/1.8 Arial,sans-serif; letter-spacing: .19em; text-shadow: 0 0 4px #ffeaf03b }
+.session { left: 5.5%; display: flex; align-items: center; gap: 12px }
+.session::after { content: ''; position: absolute; right: -32px; width: 87px; height: 1px; background: linear-gradient(90deg,transparent,#bfd9cf 14%,transparent 19% 59%,#a7cfc2 66%,transparent) }
+.session strong,.activity strong { display: block; color: #df88b5; font-weight: 500 }
+.bars.small { width: 34px; height: 16px; margin-left: 10px; opacity: .85 }
+.activity { right: 5.3%; padding-left: 21px }
+.activity::before { content: ''; position: absolute; left: 0; top: -2px; bottom: -2px; width: 1px; background: linear-gradient(#552c40,#f0e1e8 17% 81%,#4d283b) }
+#wave { position: absolute; bottom: 1.25%; width: 100%; height: 16% }
+.rail { position: absolute; inset: auto 2.3% 2.3%; height: 15px; pointer-events: none }
+.rail i { position: absolute; bottom: 0; width: 16%; height: 15px; border-bottom: 1px solid transparent; border-image: linear-gradient(90deg,#fb2489,#661331 43%,transparent) 1; transform: skewX(35deg) }
+.rail i::before { content: ''; display: block; width: 38px; height: 9px; border-left: 1px solid #eccbdc; border-bottom: 1px solid #ff368b }
+.rail i:last-child { right: 0; transform: scaleX(-1) skewX(35deg) }
+.dock { position: absolute; bottom: max(1.05%,env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); display: grid; grid-template-columns: repeat(7,1fr); place-items: center; width: min(440px,88vw); height: 50px; padding: 0 19px; border: 1px solid #917f88; border-top-color: #b79ca9; border-radius: 32px; background: linear-gradient(#140c10f5,#020102 26%,#030203 80%,#10070c); box-shadow: 0 3px 9px #000 }
+.dock svg { width: 23px; height: 23px; stroke: currentColor; stroke-width: 1.2; fill: none; stroke-linecap: round; stroke-linejoin: round }
+.dock>svg { opacity: .88; filter: drop-shadow(0 0 2px #fff3) }
+.dock button { position: relative; width: 41px; height: 42px; display: grid; place-items: center; border: 0; background: none; color: #ffe1ee; cursor: pointer }
+.dock button svg { stroke-width: 1.65; filter: drop-shadow(0 0 1px #ff0063) drop-shadow(0 0 2px #ff0068) drop-shadow(0 0 4px #ff0078) }
+.dock .home { width: 39px; height: 39px; border: 1px solid #ff488d; border-radius: 50%; box-shadow: 0 0 7px #ff0063, inset 0 0 5px #ff0063; background: radial-gradient(#390017, #090004 44%,#60092b 62%,#fa0d63 65%,#270013 74%) }
+.dock button:hover,.dock button[aria-pressed=true] { color: white; background-color: #68102c55; border-radius: 50% }
+.dock button:focus-visible { outline: 2px solid white }
+#message { position: absolute; bottom: calc(3% + 52px); left: 50%; transform: translateX(-50%); width: max-content; max-width: 90%; padding: 10px 16px; border: 1px solid #74304f; border-radius: 12px; background: #10080ff5; color: #ffdbeb; text-align: center; font-size: 13px }
+@media(max-width:650px) {
+  .orbit { width: min(105vw,68vh); left: 50% }
+  .session,.activity { top: 77%; font-size: 9px }
+  .voice-status { gap: 5px } .bars { width: 28px }
+  .dock { height: 46px; padding: 0 8px }
+}

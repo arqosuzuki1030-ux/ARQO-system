@@ -1,9 +1,9 @@
 import { animate } from './visual.js';
 const mic=document.querySelector('#mic'),message=document.querySelector('#message');
-const status=document.querySelector('#status'),activity=document.querySelector('#activity');
+const status=document.querySelector('#status');
 let session=null;
 function state(name){
-  if(status.textContent!==name){status.textContent=name;activity.textContent=name;}
+  if(status.textContent!==name) status.textContent=name;
   mic.setAttribute('aria-pressed',String(!!session));
   mic.title=session?'音声会話を停止':'音声会話を開始';mic.setAttribute('aria-label',mic.title);
 }
@@ -60,6 +60,10 @@ function describe(err){
   return err.message || '音声を開始できませんでした。';
 }
 async function start(){
+  if(location.protocol!=='http:' || !['localhost','127.0.0.1'].includes(location.hostname)){
+    notice('音声対話はローカル版で利用できます。npm start で起動し、localhost:3000 を開いてください。');
+    return;
+  }
   const s={sources:new Set(),next:0,lastVoice:0,thinking:0};session=s;state('CONNECTING');notice();
   s.timeout=setTimeout(()=>stop(s,'接続またはマイクの許可がタイムアウトしました。'),45000);
   try{
